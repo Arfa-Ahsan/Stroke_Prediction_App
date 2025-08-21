@@ -1,0 +1,28 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+my_venv/
+stroke_env/
+
+# Build/packaging
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter/Streamlit
+.ipynb_checkpoints/
+.streamlit/
+
+# OS/files
+.DS_Store
+Thumbs.db
